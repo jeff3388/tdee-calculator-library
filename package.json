@@ -1,0 +1,30 @@
+{
+  "name": "@twjojo/tdee-calculator-library",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library for TDEE calculation using Mifflin-St Jeor, Harris-Benedict, and Katch-McArdle formulas",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test src/*.test.ts"
+  },
+  "keywords": [
+    "tdee",
+    "bmr",
+    "calorie",
+    "nutrition",
+    "health",
+    "fitness",
+    "mifflin-st-jeor",
+    "harris-benedict",
+    "taiwan"
+  ],
+  "author": "twjojo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/twjojo/tdee-calculator-library"
+  }
+}
